@@ -1,0 +1,8 @@
+# third-party tools, see README
+/tools/vasm/
+/tools/venv/
+/tools/winuae/
+/tools/dl/
+# generated
+/build/
+__pycache__/
