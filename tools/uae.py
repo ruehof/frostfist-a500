@@ -6,7 +6,7 @@ def start(cfg='a500.uae',*extra):
     global proc
     ini=os.path.join(R,'winuae','winuae.ini')
     if not os.path.exists(ini): open(ini,'w').write('[WinUAE]\n')
-    proc=subprocess.Popen([EXE,'-f',os.path.join(R,cfg),'-s','use_gui=no','-s','win32.start_not_captured=true','-s','floppy0='+os.path.join(R,'..','FROSTFAUST.adf'),*extra],cwd=os.path.dirname(EXE)); time.sleep(3); return proc
+    proc=subprocess.Popen([EXE,'-f',os.path.join(R,cfg),'-s','use_gui=no','-s','win32.start_not_captured=true','-s','floppy0='+os.path.join(R,'..','FROSTFIST.adf'),*extra],cwd=os.path.dirname(EXE)); time.sleep(3); return proc
 def ipc(msg):
     for _ in range(40):
         try:

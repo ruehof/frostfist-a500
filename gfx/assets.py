@@ -53,9 +53,9 @@ def bob(a,name,mask=True):
 for i in (0,1): bob(M.ball(0,i),f'BALLA{i}'); bob(M.ball(1,i),f'BALLB{i}'); bob(M.ball(0,i)[:,::-1],f'BALLAL{i}'); bob(M.ball(1,i)[:,::-1],f'BALLBL{i}')
 for i in range(3): bob(M.spark(0,i),f'SPARK{i}'); bob(M.spark(1,i),f'BSPARK{i}')
 R=((.40,6),(.68,7),(9,3)); RI=((.42,6),(.62,5),(9,5))
-for n,t in (('T_R1','RUNDE 1'),('T_R2','RUNDE 2'),('T_R3','FINALE!'),('T_FIGHT','KAMPF!'),('T_KO','K.O.!'),('T_TIME','ZEIT UM'),('T_KLAUS','KLAUS SIEGT'),('T_KRAMP','KRAMPUS SIEGT'),('T_DRAW','REMIS')):
+for n,t in (('T_R1','ROUND 1'),('T_R2','ROUND 2'),('T_R3','FINAL!'),('T_FIGHT','FIGHT!'),('T_KO','K.O.!'),('T_TIME','TIME UP'),('T_KLAUS','KLAUS WINS'),('T_KRAMP','KRAMPUS WINS'),('T_DRAW','DRAW')):
     bob(M.bigtext(t,208,36,21 if len(t)>11 else 25 if len(t)>10 else 30,R),n,False)
-bob(M.bigtext('FROSTFAUST',288,58,44,RI,1,True),'LOGO',False)
+bob(M.bigtext('FROSTFIST',288,58,44,RI,1,True),'LOGO',False)
 # --- Kaempfer
 hdr={}; fast=bytearray(); alt=0; lost=0; tot=0; fm=np.load('build/fighters.npz'); recs=[]
 cl={'klaus':{8:2,9:3,10:3},'krampus':{8:1,9:2,10:5}}
@@ -176,7 +176,7 @@ open('build/font8.bin','wb').write(b''.join(bits(g) for g in f8)); open('build/f
 open('build/digits.bin','wb').write(b''.join(bits((d>>p)&1) for d in M.digits() for p in range(3)))
 # --- Ladebild (1 Plane 320x24)
 from PIL import Image, ImageDraw
-im=Image.new('L',(320,24),0); D=ImageDraw.Draw(im); t='FROSTFAUST wird geladen ...'; f=M.big(18); D.text((160-D.textlength(t,font=f)/2,0),t,font=f,fill=255)
+im=Image.new('L',(320,24),0); D=ImageDraw.Draw(im); t='FROSTFIST is loading ...'; f=M.big(18); D.text((160-D.textlength(t,font=f)/2,0),t,font=f,fill=255)
 open('build/loadtxt.bin','wb').write(bits(np.asarray(im)>120))
 # --- Include
 eq.update(TOP=TOP,LINES=LINES,PFA=PFA,PFB=PFB,HUD=HUD,COP1=COP1,COP2=COP2,CACHE=CACHE,CSLOT=CSLOT,CHIPIMG=CHIP,CHIPLEN=len(chip),FASTFILE=FASTFILE,FASTTOTAL=FASTTOTAL,COPLEN=COPLEN,NFR=nf,NCLR=NCLR,FSY=FSY,SLY=SLY,FEET=FEET,PFROW=PFROW,PFW=PFW,BGW=BGW)

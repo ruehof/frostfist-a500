@@ -1,4 +1,4 @@
-# FROSTFAUST – Klaus gegen Krampus
+# FROSTFIST – Klaus gegen Krampus
 
 [English version](README.md)
 
@@ -9,8 +9,9 @@
 Ein Kampfspiel im Geist von „Street Fighter II“ für den **Amiga 500** (OCS, 512 KB Chip + 512 KB Erweiterung, PAL),
 komplett in 68000-Assembler. Figuren, Bühne, Musik und Geräusche sind eigene Schöpfungen, nichts stammt von Capcom.
 Entstanden mit Claude (Anthropic) als Programmierer und Grafiker, nach Ideen und Spieltests von ruehof.
+Die Texte im Spiel sind englisch. Version 1.0 hieß FROSTFAUST und war deutsch.
 
-**Starten:** [WinUAE](https://www.winuae.net) installieren und `start.bat` doppelklicken. Oder `FROSTFAUST.adf` in einen anderen
+**Starten:** [WinUAE](https://www.winuae.net) installieren und `start.bat` doppelklicken. Oder `FROSTFIST.adf` in einen anderen
 Emulator bzw. auf eine echte Diskette übertragen; sie bootet von selbst.
 
 ## Steuerung

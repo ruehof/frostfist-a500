@@ -1,4 +1,4 @@
-# FROSTFAUST ("Frost Fist") – Klaus vs. Krampus
+# FROSTFIST – Klaus vs. Krampus
 
 [Deutsche Fassung](README.de.md)
 
@@ -10,13 +10,13 @@ written entirely in 68000 assembly and running at 50 frames per second.
 ![Sunset](bilder/abendrot.png)
 
 Santa KLAUS and the horned KRAMPUS settle things on a frozen lake, under the northern lights, at sunset and in icy blue light.
-Characters, stage, graphics and sounds are original creations. In-game text is German.
+Characters, stage, graphics and sounds are original creations. Version 1.0 was called FROSTFAUST and had German text.
 Made with Claude (Anthropic) as programmer and artist, from ideas and play-testing by ruehof.
 
 ## Testers with a real A500 wanted!
 
 So far the game has only been tested in the cycle-exact WinUAE emulator with the free AROS ROM, never on real hardware or with an
-original Kickstart. If you own an A500 with 1 MB, please try `FROSTFAUST.adf` and open an issue. Useful details:
+original Kickstart. If you own an A500 with 1 MB, please try `FROSTFIST.adf` and open an issue. Useful details:
 
 - Kickstart version, type of memory expansion, floppy drive or Gotek
 - Does it boot and load all the way to the title screen?
@@ -48,7 +48,6 @@ Player 2: joystick in port 1, or **cursor keys**, **K** / **L**.
 **ESC** returns to the title. **R** shows the raster time (the border turns red once the next frame is done).
 Best of three rounds, 60 seconds each. The computer opponent reacts faster from round to round.
 A demo fight starts after 30 seconds on the title screen.
-Menu: KLAUS SPIELEN = play Klaus, KRAMPUS SPIELEN = play Krampus, ZWEI SPIELER = two players, ZUSCHAUEN = watch.
 
 ![K.O.](bilder/ko.png)
 ![Icy blue light](bilder/morgen.png)
